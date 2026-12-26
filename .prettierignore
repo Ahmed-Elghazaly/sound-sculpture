@@ -1,0 +1,4 @@
+dist
+dist-artifact
+coverage
+node_modules
